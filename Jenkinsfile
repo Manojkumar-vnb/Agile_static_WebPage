@@ -6,7 +6,7 @@ pipeline {
         }
         stage('Build Image') {
             steps {
-                sh 'docker build -t timetable-app:latest .'
+                bat 'docker build -t timetable-app:latest .'
             }
         }
     }
